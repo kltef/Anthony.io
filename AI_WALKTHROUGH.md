@@ -1,6 +1,11 @@
 # State.io AI: a walkthrough of the current code
 
 Written from the code as it is now (web build 61, Rust engine). Every file named here was read in full.
+**Who's who.** "Anthony" in the docs is you, the developer; your play data was used to train the old
+models. "Chris," "the play-tester," and "Fader" in the code and docs are the same person: your
+play-tester, who renamed himself. The `fader` names in `tools/` and `BEAT_FADER.md` and the `chris`
+names in `engine/` are all him. Where this doc says "the play-tester," it means him.
+
 This doc replaces the older design docs (FINDINGS, BEAT_FADER, nightmare*.md, wasm_integration.md),
 which describe the removed neural-net AI.
 
@@ -144,7 +149,7 @@ tuner in `bin/tune.rs`.
 ## 6. The play-tester bot (`chris.rs`)
 
 Built from the play-tester's exported games (the header of this file lists what it reproduces). It's an
-opponent, not a tier.
+opponent, not a tier. The same person is also called "Fader" in `tools/` and `BEAT_FADER.md`.
 
 - **Strikes:** cheapest enemy or neutral target first. Neutrals need 1.3× what it takes. Enemies need
   6× (or 3× in the fitted version used by the planner). He can attack from several of his states at once
